@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Pietro
+
 using System.Text;
 using System.Text.RegularExpressions;
 

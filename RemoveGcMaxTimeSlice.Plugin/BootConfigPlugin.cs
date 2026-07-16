@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Pietro
+
 using BepInEx;
 using BepInEx.Unity.IL2CPP;
 
